@@ -1,0 +1,15 @@
+{
+  "name": "ara125-leitura-critica",
+  "version": "1.0.0",
+  "description": "Interpretar textos, fontes e argumentos: cada frase classificada como fato, opinião ou fonte, com alertas e índice crítico — local e privado.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "engines": { "node": ">=22.18" },
+  "scripts": {
+    "demo": "node src/main.ts demo",
+    "grafico": "node src/main.ts grafico",
+    "serve": "node src/main.ts serve",
+    "test": "node --test tests/*.test.ts"
+  }
+}
