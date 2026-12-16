@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="192" viewBox="0 0 192 192" role="img" aria-label="ARA 125 — lupa âmbar sobre página sublinhada">
+  <rect width="192" height="192" rx="26" fill="#171008"/>
+  <rect x="34" y="26" width="104" height="140" rx="10" fill="#2a1d0e" stroke="#ffb020" stroke-width="3"/>
+  <g stroke-linecap="round">
+    <line x1="50" y1="54" x2="122" y2="54" stroke="#ffe9c4" stroke-width="7"/>
+    <line x1="50" y1="64" x2="122" y2="64" stroke="#ffb020" stroke-width="4"/>
+    <line x1="50" y1="86" x2="108" y2="86" stroke="#ffe9c4" stroke-width="7"/>
+    <line x1="50" y1="96" x2="108" y2="96" stroke="#ff7a59" stroke-width="4"/>
+    <line x1="50" y1="118" x2="96" y2="118" stroke="#ffe9c4" stroke-width="7"/>
+    <line x1="50" y1="128" x2="96" y2="128" stroke="#ffd97a" stroke-width="4"/>
+  </g>
+  <circle cx="126" cy="126" r="30" fill="#ffb02022" stroke="#ffb020" stroke-width="7"/>
+  <line x1="148" y1="148" x2="170" y2="170" stroke="#ffb020" stroke-width="10" stroke-linecap="round"/>
+</svg>
